@@ -1,0 +1,184 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"UUID": "com.goldenbunker.whackabroligarch",
+	"SDKVersion": 2,
+	"Name": "Whack-A-Broligarch",
+	"Version": "1.0.0.0",
+	"Author": "Golden Bunker Games",
+	"Description": "Tech billionaires keep surfacing from a hoard of gold coins. Whack them before they duck back under. All three pay out, but not equally: the common one is worth a point, the second ten, and the rarest twenty. Four difficulty levels, timed rounds of 5/10/20/30 seconds plus an endless mode where hits buy seconds on the clock, and a high score kept for every combination.",
+	"Category": "Whack-A-Broligarch",
+	"CategoryIcon": "imgs/actions/category",
+	"Icon": "imgs/plugin/icon",
+	"CodePath": "bin/plugin.js",
+	"Nodejs": {
+		"Version": "20"
+	},
+	"Software": {
+		"MinimumVersion": "6.5"
+	},
+	"OS": [
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		},
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		}
+	],
+	"Profiles": [
+		{
+			"Name": "profiles/StreamDeck",
+			"DeviceType": 0,
+			"DontAutoSwitchWhenInstalled": true
+		},
+		{
+			"Name": "profiles/StreamDeckMini",
+			"DeviceType": 1,
+			"DontAutoSwitchWhenInstalled": true
+		},
+		{
+			"Name": "profiles/StreamDeckXL",
+			"DeviceType": 2,
+			"DontAutoSwitchWhenInstalled": true
+		},
+		{
+			"Name": "profiles/StreamDeckPlus",
+			"DeviceType": 7,
+			"DontAutoSwitchWhenInstalled": true
+		},
+		{
+			"Name": "profiles/StreamDeckNeo",
+			"DeviceType": 9,
+			"DontAutoSwitchWhenInstalled": true
+		}
+	],
+	"Actions": [
+		{
+			"UUID": "com.goldenbunker.whackabroligarch.launcher",
+			"Name": "Whack-A-Broligarch",
+			"Icon": "imgs/actions/launcher",
+			"Tooltip": "Open the Whack-A-Broligarch game board",
+			"States": [
+				{
+					"Image": "imgs/keys/launcher",
+					"TitleColor": "#FFE9A0",
+					"TitleAlignment": "top",
+					"FontFamily": "Verdana",
+					"FontStyle": "Bold",
+					"FontSize": 8
+				}
+			],
+			"SupportedInMultiActions": false
+		},
+		{
+			"UUID": "com.goldenbunker.whackabroligarch.start",
+			"Name": "Start",
+			"Icon": "imgs/actions/start",
+			"Tooltip": "Start a round; hold to cancel a running round or leave the game board",
+			"States": [
+				{
+					"Image": "imgs/keys/idle",
+					"TitleColor": "#FFE9A0",
+					"TitleAlignment": "middle",
+					"FontFamily": "Verdana",
+					"FontStyle": "Bold",
+					"FontSize": 10
+				},
+				{
+					"Image": "imgs/keys/active",
+					"TitleColor": "#FFFFFF",
+					"TitleAlignment": "middle",
+					"FontFamily": "Verdana",
+					"FontStyle": "Bold",
+					"FontSize": 10
+				}
+			],
+			"DisableAutomaticStates": true,
+			"SupportedInMultiActions": false,
+			"UserTitleEnabled": false,
+			"VisibleInActionsList": false
+		},
+		{
+			"UUID": "com.goldenbunker.whackabroligarch.timer",
+			"Name": "Difficulty / Timer",
+			"Icon": "imgs/actions/timer",
+			"Tooltip": "Press to change the round length, hold to change the difficulty",
+			"PropertyInspectorPath": "ui/timer.html",
+			"States": [
+				{
+					"Image": "imgs/keys/idle",
+					"TitleColor": "#FFE9A0",
+					"TitleAlignment": "middle",
+					"FontFamily": "Verdana",
+					"FontStyle": "Bold",
+					"FontSize": 10
+				},
+				{
+					"Image": "imgs/keys/active",
+					"TitleColor": "#FFFFFF",
+					"TitleAlignment": "middle",
+					"FontFamily": "Verdana",
+					"FontStyle": "Bold",
+					"FontSize": 10
+				}
+			],
+			"DisableAutomaticStates": true,
+			"SupportedInMultiActions": false,
+			"UserTitleEnabled": false,
+			"VisibleInActionsList": false
+		},
+		{
+			"UUID": "com.goldenbunker.whackabroligarch.score",
+			"Name": "Score",
+			"Icon": "imgs/actions/score",
+			"Tooltip": "Press to toggle between the current score and the high score",
+			"States": [
+				{
+					"Image": "imgs/keys/idle",
+					"TitleColor": "#FFE9A0",
+					"TitleAlignment": "middle",
+					"FontFamily": "Verdana",
+					"FontStyle": "Bold",
+					"FontSize": 10
+				},
+				{
+					"Image": "imgs/keys/active",
+					"TitleColor": "#FFFFFF",
+					"TitleAlignment": "middle",
+					"FontFamily": "Verdana",
+					"FontStyle": "Bold",
+					"FontSize": 10
+				}
+			],
+			"DisableAutomaticStates": true,
+			"SupportedInMultiActions": false,
+			"UserTitleEnabled": false,
+			"VisibleInActionsList": false
+		},
+		{
+			"UUID": "com.goldenbunker.whackabroligarch.tile",
+			"Name": "Game Tile",
+			"Icon": "imgs/actions/tile",
+			"Tooltip": "A tile of the game board",
+			"States": [
+				{
+					"Image": "imgs/tiles/idle"
+				},
+				{
+					"Image": "imgs/tiles/j"
+				},
+				{
+					"Image": "imgs/tiles/m"
+				},
+				{
+					"Image": "imgs/tiles/e"
+				}
+			],
+			"DisableAutomaticStates": true,
+			"SupportedInMultiActions": false,
+			"UserTitleEnabled": false,
+			"VisibleInActionsList": false
+		}
+	]
+}
